@@ -1,0 +1,6 @@
+{
+  "name": "ShopFlow AI Console",
+  "description": "Unified operations console connecting your ShopFlow product catalogue, AI chat assistant, and MCP knowledge tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
